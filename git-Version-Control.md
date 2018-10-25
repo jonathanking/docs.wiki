@@ -1,5 +1,5 @@
 ## Contributing to the docs
-
+We may not need this if we use the Wiki.
 [Docs Repo](https://github.com/dkoes/docs) , 
 [How to Fork](https://gist.github.com/Chaser324/ce0505fbed06b947d962).
 
