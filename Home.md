@@ -8,6 +8,7 @@ Hopefully the total amount of wisdom (including uncollected) is much larger.
 * [Using the department cluster](Cluster)
 * [Running molecular dynamics](Molecular-Dynamics)
 * [Creating a poster](Posters)
+* [Version Control](git-Version-Control)
 
 
 ## General logistics
