@@ -3,13 +3,6 @@
 This repository contains the collected wisdom of the research group.
 Hopefully the total amount of wisdom (including uncollected) is much larger.
 
-* [Getting connected](Connecting)
-* [Setting up your linux environment](Linux-Setup)
-* [Using the department cluster](Cluster)
-* [Running molecular dynamics](Molecular-Dynamics)
-* [Creating a poster](Posters)
-* [Version Control](git-Version-Control)
-
 
 ## General logistics
 * There is a weekly group meeting where one person presents a paper and a subset of people share recent results
