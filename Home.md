@@ -3,11 +3,11 @@
 This repository contains the collected wisdom of the research group.
 Hopefully the total amount of wisdom (including uncollected) is much larger.
 
-* [Getting connected](CONNECTING.md)
-* [Setting up your linux environment](Linux Setup)
-* [Using the department cluster](CLUSTER.md)
-* [Running molecular dynamics](MD.md)
-* [Creating a poster](POSTERS.md)
+* [Getting connected](Connecting)
+* [Setting up your linux environment](Linux-Setup)
+* [Using the department cluster](Cluster)
+* [Running molecular dynamics](Molecular-Dynamics)
+* [Creating a poster](Posters)
 
 
 ## General logistics
